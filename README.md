@@ -1,4 +1,4 @@
-# Customer-Churn-Analysis# Customer Churn Analysis Dashboard
+# Customer Churn Analysis Dashboard
 
 ## Project Overview
 The Customer Churn Analysis Dashboard is a Power BI project designed to analyze customer behaviour and identify patterns in customer churn. It provides meaningful insights into customer subscriptions, payment methods, contract types, and churn rates through interactive visualizations.
